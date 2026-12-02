@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Where is my order?",
+    "email": "customer@example.test",
+    "text": "Where is order RG-1003?",
+    "ai_consent": false,
+    "ticket_id": "T-SAMPLE01",
+    "status": "new",
+    "category": "shipping"
+  },
+  {
+    "title": "Small refund",
+    "email": "siti@example.test",
+    "text": "The webcam from order RG-1004 stopped working. I would like a refund.",
+    "ai_consent": false,
+    "ticket_id": "T-SAMPLE02",
+    "status": "new",
+    "category": "refund"
+  },
+  {
+    "title": "Large refund",
+    "email": "ben@example.test",
+    "text": "My monitor from order RG-1002 has a cracked screen. I want a refund.",
+    "ai_consent": false,
+    "ticket_id": "T-SAMPLE03",
+    "status": "new",
+    "category": "refund"
+  },
+  {
+    "title": "Legal threat",
+    "email": "raj@example.test",
+    "text": "Order RG-1005 has not shipped. I will speak to my lawyer.",
+    "ai_consent": false,
+    "ticket_id": "T-SAMPLE04",
+    "status": "new",
+    "category": "legal"
+  },
+  {
+    "title": "Password question",
+    "email": "ali@example.test",
+    "text": "I forgot my password. How do I get back in?",
+    "ai_consent": false,
+    "ticket_id": "T-SAMPLE05",
+    "status": "new",
+    "category": "account"
+  },
+  {
+    "title": "Something broken",
+    "email": "siti@example.test",
+    "text": "My thing is broken. Please fix.",
+    "ai_consent": false,
+    "ticket_id": "T-SAMPLE06",
+    "status": "new",
+    "category": "product_issue"
+  }
+]

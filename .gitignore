@@ -1,0 +1,9 @@
+.env
+backend/data/accounts.json
+backend/data/staff.json
+backend/data/approvals.state
+*.lock
+*.tmp
+__pycache__/
+.pytest_cache/
+.DS_Store
