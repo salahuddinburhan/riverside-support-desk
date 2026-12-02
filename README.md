@@ -204,7 +204,7 @@ git clone https://github.com/salahuddinburhan/riverside-support-desk
 ```
 
 ```bash
-cd YOUR-REPOSITORY
+cd riverside-support-desk
 ```
 
 ### 3. Install the Python packages
